@@ -1,7 +1,7 @@
 <p align="center"><a href="https://github.com/moneks1106-code/InputLab"><img src="assets/banner-left.svg" width="50%" alt="Hi, I'm Aleks. Free Windows tools for gaming PCs, measured, not guessed. Open InputLab."></a><a href="https://github.com/moneks1106-code/AgentTweaker"><img src="assets/banner-right.svg" width="50%" alt="Open AgentTweaker."></a></p>
 
 <p align="center">
-  I build two free Windows tools for gaming PCs, alone and in my spare time.<br>
+  I built two free Windows tools for gaming PCs, alone and in my spare time.<br>
   Both are free and stay free, and both come with a full video guide.
 </p>
 
