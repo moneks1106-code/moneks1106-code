@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="640 0 640 340" width="640" height="340" role="img" aria-labelledby="t d">
+  <!-- The banner is one drawing, 1280 x 340, shown as two pictures side by side so that each half can be a link:
+       banner-left.svg (x 0 to 640) opens InputLab, banner-right.svg (x 640 to 1280) opens AgentTweaker.
+       The two files differ only in the first line (viewBox) and in the title. -->
+  <title id="t">AgentTweaker</title>
+  <desc id="d">Free Windows tools for gaming PCs: InputLab and AgentTweaker.</desc>
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1280" y2="340">
+      <stop offset="0" stop-color="#151226"/>
+      <stop offset="0.55" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#071a33"/>
+    </linearGradient>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="700" y1="0" x2="1220" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#0a84ff"/>
+    </linearGradient>
+    <radialGradient id="glowPurple" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0a84ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#0a84ff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1280" height="340" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="340" fill="url(#bg)"/>
+    <circle cx="170" cy="20" r="260" fill="url(#glowPurple)"/>
+    <circle cx="1130" cy="330" r="300" fill="url(#glowBlue)"/>
+
+    <!-- Report intervals over time: an even line with a few late reports. -->
+    <g opacity="0.9">
+      <line x1="700" y1="228" x2="1220" y2="228" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+      <line x1="700" y1="186" x2="1220" y2="186" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+      <line x1="700" y1="144" x2="1220" y2="144" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+      <polyline fill="none" stroke="url(#line)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"
+        points="700,228 716,225 732,230 748,226 764,229 780,223 796,228 812,169 828,227 844,225 860,230 876,226 892,229 908,224 924,228 940,226 956,199 972,228 988,225 1004,229 1020,226 1036,230 1052,224 1068,137 1084,227 1100,226 1116,229 1132,225 1148,228 1164,226 1180,213 1196,228 1212,226 1220,227"/>
+      <circle cx="812" cy="169" r="4.5" fill="#a78bfa"/>
+      <circle cx="956" cy="199" r="4.5" fill="#8f8cfc"/>
+      <circle cx="1068" cy="137" r="4.5" fill="#3d86ff"/>
+      <circle cx="1180" cy="213" r="4.5" fill="#0a84ff"/>
+    </g>
+
+    <!-- Processor cores: eight, some busier than others. -->
+    <g transform="translate(700 48)">
+      <g fill="#0a84ff">
+        <rect x="0" y="0" width="54" height="54" rx="10" fill-opacity="0.18"/>
+        <rect x="66" y="0" width="54" height="54" rx="10" fill-opacity="0.85"/>
+        <rect x="132" y="0" width="54" height="54" rx="10" fill-opacity="0.55"/>
+        <rect x="198" y="0" width="54" height="54" rx="10" fill-opacity="0.95"/>
+        <rect x="264" y="0" width="54" height="54" rx="10" fill-opacity="0.30"/>
+        <rect x="330" y="0" width="54" height="54" rx="10" fill-opacity="0.70"/>
+        <rect x="396" y="0" width="54" height="54" rx="10" fill-opacity="0.22"/>
+        <rect x="462" y="0" width="54" height="54" rx="10" fill-opacity="0.45"/>
+      </g>
+      <g fill="none" stroke="#ffffff" stroke-opacity="0.16">
+        <rect x="0.5" y="0.5" width="53" height="53" rx="10"/>
+        <rect x="66.5" y="0.5" width="53" height="53" rx="10"/>
+        <rect x="132.5" y="0.5" width="53" height="53" rx="10"/>
+        <rect x="198.5" y="0.5" width="53" height="53" rx="10"/>
+        <rect x="264.5" y="0.5" width="53" height="53" rx="10"/>
+        <rect x="330.5" y="0.5" width="53" height="53" rx="10"/>
+        <rect x="396.5" y="0.5" width="53" height="53" rx="10"/>
+        <rect x="462.5" y="0.5" width="53" height="53" rx="10"/>
+      </g>
+    </g>
+
+    <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+      <text x="64" y="120" font-size="64" font-weight="700" fill="#ffffff">Hi, I'm Aleks</text>
+      <text x="64" y="172" font-size="27" font-weight="400" fill="#c9d1d9">Free Windows tools for gaming PCs.</text>
+      <text x="64" y="208" font-size="27" font-weight="400" fill="#c9d1d9">Measured, not guessed.</text>
+
+      <!-- The two buttons: each lies in the half that links to its tool. -->
+      <g transform="translate(64 248)">
+        <rect width="196" height="48" rx="24" fill="#a78bfa" fill-opacity="0.22" stroke="#a78bfa" stroke-opacity="0.75" stroke-width="1.5"/>
+        <text x="86" y="32" font-size="22" font-weight="600" fill="#e3d9ff" text-anchor="middle">InputLab</text>
+        <path d="M158 16 l8 8 l-8 8" fill="none" stroke="#e3d9ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g transform="translate(700 248)">
+        <rect width="248" height="48" rx="24" fill="#0a84ff" fill-opacity="0.22" stroke="#0a84ff" stroke-opacity="0.75" stroke-width="1.5"/>
+        <text x="112" y="32" font-size="22" font-weight="600" fill="#b9dbff" text-anchor="middle">AgentTweaker</text>
+        <path d="M210 16 l8 8 l-8 8" fill="none" stroke="#b9dbff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+
+    <rect x="0.5" y="0.5" width="1279" height="339" rx="22" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+  </g>
+</svg>
